@@ -1,11 +1,20 @@
 # Welcome to the LRGparser wiki!
 ## Here is a list of useful webpages if you want to know more about ...
-* LRGs 
+* ### LRGs and their usage
   
     Locus Reference Genome FAQs:  
-http://www.lrg-sequence.org/faq
+http://www.lrg-sequence.org/faq  
+  
+    Overview and demo of the Locus Reference Genomic (LRG) resource (webinar):  
+https://www.ebi.ac.uk/training/online/course/locus-reference-genomic-lrg-resource-webinar
+  
+    Use of LRGs to report clinically relevant sequence variants:  
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3965024/pdf/gkt1198.pdf  
+  
+    Human Genome Variation Society (HGVS) reference sequence recommendations:  
+http://www.hgvs.org/mutnomen/refseq.html
 
-* BED file  
+* ### BED file  
   
     BED file format:  
 http://software.broadinstitute.org/software/igv/BED  
@@ -14,7 +23,7 @@ http://www.ensembl.org/info/website/upload/bed.html
     More on BED and other file formats:  
 https://genome.ucsc.edu/FAQ/FAQformat
 
-* Human genome reference assemblies  
+* ### Human genome reference assemblies  
   
     Assembly GRCh38 vs. Assembly GRCh37:  
 https://en.wikipedia.org/wiki/Reference_genome
@@ -22,7 +31,7 @@ https://en.wikipedia.org/wiki/Reference_genome
     NCBI Genome Remapping Service:  
 https://www.ncbi.nlm.nih.gov/genome/tools/remap
 
-* Overlapping genes  
+* ### Overlapping genes  
   
     Overlapping genes in the human and mouse genomes:  
 http://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-9-169
