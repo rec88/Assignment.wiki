@@ -47,7 +47,7 @@ https://en.wikipedia.org/wiki/Reference_genome
     NCBI Genome Remapping Service:  
 https://www.ncbi.nlm.nih.gov/genome/tools/remap  
   
-    UCSC Human Genome Browser Gateway:
+    UCSC Human Genome Browser Gateway:  
 http://genome-euro.ucsc.edu/cgi-bin/hgGateway?db=hg38&redirect=manual&source=genome.ucsc.edu   
 
 * ### Overlapping genes  
