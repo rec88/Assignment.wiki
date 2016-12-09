@@ -20,8 +20,16 @@ http://www.hgvs.org/mutnomen/refseq.html
 http://software.broadinstitute.org/software/igv/BED  
 http://www.ensembl.org/info/website/upload/bed.html  
 
-    More on BED and other file formats:  
-https://genome.ucsc.edu/FAQ/FAQformat
+    More on BED and other genome data file formats:  
+https://genome.ucsc.edu/FAQ/FAQformat  
+  
+    Make a custom BED file:  
+https://www.dnastar.com/seqman_ngen_help/index.html#!Documents/makeacustombedfile.htm  
+  
+    Extract sequences from a FASTA file for each of the intervals defined in a BED file:  
+    1. Install _bedtools_: http://bedtools.readthedocs.io/en/latest/content/installation.html  
+    2. Invoke _bedtools_: http://bedtools.readthedocs.io/en/latest/content/bedtools-suite.html  
+    3. Use getfasta function: http://bedtools.readthedocs.io/en/latest/content/tools/getfasta.html  
 
 * ### Human genome reference assemblies  
   
