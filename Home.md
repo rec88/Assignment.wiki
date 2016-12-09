@@ -1,11 +1,11 @@
 # Welcome to the LRGparser wiki!
 ## Here is a list of useful webpages if you want to know more about ...
-*** LRGs **
+* LRGs 
   
     Locus Reference Genome FAQs:  
 http://www.lrg-sequence.org/faq
 
-*** BED file **
+* BED file  
   
     BED file format:  
 http://software.broadinstitute.org/software/igv/BED  
