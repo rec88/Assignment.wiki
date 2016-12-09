@@ -29,7 +29,7 @@ https://www.dnastar.com/seqman_ngen_help/index.html#!Documents/makeacustombedfil
     Extract sequences from a FASTA file for each of the intervals defined in a BED file:  
     1. Install _bedtools_: http://bedtools.readthedocs.io/en/latest/content/installation.html  
     2. Invoke _bedtools_: http://bedtools.readthedocs.io/en/latest/content/bedtools-suite.html  
-    3. Use getfasta: http://bedtools.readthedocs.io/en/latest/content/tools/getfasta.html  
+    3. Use _getfasta_: http://bedtools.readthedocs.io/en/latest/content/tools/getfasta.html  
   
 * ### Convert LRG coordinates to genomic coordinates in BED file:  
   
@@ -48,6 +48,10 @@ https://en.wikipedia.org/wiki/Reference_genome
 https://www.ncbi.nlm.nih.gov/genome/tools/remap
 
 * ### Overlapping genes  
-  
+
+  Definition:  
+http://www.biology-online.org/dictionary/Overlapping_genes  
+https://en.wikipedia.org/wiki/Overlapping_gene  
+
     Overlapping genes in the human and mouse genomes:  
 http://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-9-169
