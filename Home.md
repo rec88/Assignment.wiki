@@ -53,5 +53,9 @@ https://www.ncbi.nlm.nih.gov/genome/tools/remap
 http://www.biology-online.org/dictionary/Overlapping_genes  
 https://en.wikipedia.org/wiki/Overlapping_gene  
 
-    Overlapping genes in the human and mouse genomes:  
-http://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-9-169
+    Overlapping of genes in the human genome:  
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614620/pdf/IJBS-3-14.pdf  
+  
+    Overlapping genes and gene regulation:  
+http://www.sciencedirect.com/science/article/pii/S0888754312001292  
+
