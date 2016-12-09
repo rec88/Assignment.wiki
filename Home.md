@@ -47,7 +47,7 @@ https://en.wikipedia.org/wiki/Reference_genome
     NCBI Genome Remapping Service:  
 https://www.ncbi.nlm.nih.gov/genome/tools/remap  
   
-    GRCh38 Assembly highlights and Genome Browser Gateway (UCSC):  
+    GRCh38 assembly highlights and the UCSC Genome Browser Gateway:  
 http://genome-euro.ucsc.edu/cgi-bin/hgGateway?   
 
 * ### Overlapping genes  
