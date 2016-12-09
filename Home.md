@@ -29,7 +29,15 @@ https://www.dnastar.com/seqman_ngen_help/index.html#!Documents/makeacustombedfil
     Extract sequences from a FASTA file for each of the intervals defined in a BED file:  
     1. Install _bedtools_: http://bedtools.readthedocs.io/en/latest/content/installation.html  
     2. Invoke _bedtools_: http://bedtools.readthedocs.io/en/latest/content/bedtools-suite.html  
-    3. Use getfasta function: http://bedtools.readthedocs.io/en/latest/content/tools/getfasta.html  
+    3. Use getfasta: http://bedtools.readthedocs.io/en/latest/content/tools/getfasta.html  
+  
+* ### Convert LRG coordinates to genomic coordinates in BED file:  
+  
+    One-Based Vs Zero-Based Coordinate Systems:  
+    1. Conventions: http://alternateallele.blogspot.co.uk/2012/03/genome-coordinate-conventions.html
+    2. Tutorial: https://www.biostars.org/p/84686/  
+    3. Discussion of advantages/disadvantages: https://www.biostars.org/p/6373/  
+
 
 * ### Human genome reference assemblies  
   
