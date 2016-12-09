@@ -1,5 +1,5 @@
 # Welcome to the LRGparser wiki!
-## Here is a list of useful webpages if you want to know more about ...
+## Here is a list of useful web pages, if you want to know more about ...
 * ### LRGs and their usage
   
     Locus Reference Genome FAQs:  
@@ -31,7 +31,7 @@ https://www.dnastar.com/seqman_ngen_help/index.html#!Documents/makeacustombedfil
     2. Invoke _bedtools_: http://bedtools.readthedocs.io/en/latest/content/bedtools-suite.html  
     3. Use _getfasta_: http://bedtools.readthedocs.io/en/latest/content/tools/getfasta.html  
   
-* ### Convert LRG coordinates to genomic coordinates in BED file:  
+* ### How to convert LRG coordinates to genomic coordinates (in BED file):  
   
     One-Based Vs Zero-Based Coordinate Systems:  
     1. Conventions: http://alternateallele.blogspot.co.uk/2012/03/genome-coordinate-conventions.html
@@ -53,7 +53,7 @@ https://www.ncbi.nlm.nih.gov/genome/tools/remap
 http://www.biology-online.org/dictionary/Overlapping_genes  
 https://en.wikipedia.org/wiki/Overlapping_gene  
 
-    Overlapping of genes in the human genome:  
+    Overlapping genes in the human genome:  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614620/pdf/IJBS-3-14.pdf  
   
     Overlapping genes and gene regulation:  
