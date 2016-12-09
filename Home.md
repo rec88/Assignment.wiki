@@ -42,6 +42,7 @@ https://www.dnastar.com/seqman_ngen_help/index.html#!Documents/makeacustombedfil
 * ### Human genome reference assemblies  
   
     Assembly GRCh38 vs. Assembly GRCh37:  
+https://www.quora.com/What-are-the-differences-between-GRCh38-and-GRCh37  
 https://en.wikipedia.org/wiki/Reference_genome
   
     NCBI Genome Remapping Service:  
