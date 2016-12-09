@@ -14,7 +14,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3965024/pdf/gkt1198.pdf
     Human Genome Variation Society (HGVS) reference sequence recommendations:  
 http://www.hgvs.org/mutnomen/refseq.html
 
-* ### BED file  
+* ### BED files  
   
     BED file format:  
 http://software.broadinstitute.org/software/igv/BED  
@@ -54,6 +54,7 @@ http://www.biology-online.org/dictionary/Overlapping_genes
 https://en.wikipedia.org/wiki/Overlapping_gene  
 
     Overlapping genes in the human genome:  
+http://what-when-how.com/genomics/overlapping-genes-in-the-human-genome-genomics/  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614620/pdf/IJBS-3-14.pdf  
   
     Overlapping genes and gene regulation:  
